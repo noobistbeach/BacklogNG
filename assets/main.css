@@ -1,0 +1,9 @@
+main {
+    background-color: aliceblue;
+    margin: auto;
+    width: 75%;
+    text-align: center;
+}
+#addGame, #nextGame {
+    margin-bottom: 5px;
+}
