@@ -6,6 +6,8 @@
         <meta name="description" content="A simple games backlog recommendation page">
         <title>BacklogNG</title>
         <link href="assets/main.css" rel="stylesheet">
+        <script src="assets/main.js"></script>
+
     </head>
     <body>
         <header>
@@ -13,18 +15,10 @@
         </header>
         <main>
             <section>
-                <form for="" id="recommendationTable">
-                    <fieldset id="addGame">
-                        <legend>Simplify your backlog</legend>
-                        <input type="text" id="gameName" placeholder="Deus Ex Mankind Divided">
-                        <!---->
-                        <input type="button" value="Add Game" id="addGame">
-                    </fieldset>
-                    <fieldset id="playNextGame">
-                        <label>What should you play next...?</label>
-                        <input type="button" value="Play Next" id="playNext">
-                    </fieldset>
-                </form>
+                <input type="text" id="gameName" placeholder="Deus Ex Mankind Divided">
+                <button onclick="addNextGame()">Add Game</button>
+                <label>What should you play next...?</label>
+                <button onclick="pickRandomGame()">Play Next</button>
                 <hr>
                 <p id="nextGame"></p>
             </section>
